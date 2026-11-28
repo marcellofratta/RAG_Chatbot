@@ -1,0 +1,8 @@
+name: cosmos
+
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: example
+      POSTGRES_DB: exampledb
