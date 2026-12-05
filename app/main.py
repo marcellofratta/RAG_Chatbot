@@ -4,5 +4,5 @@ app = FastAPI()
 
 @app.get('/health')
 def get_health():
-    pass
+    return {'status':'ok'}
 

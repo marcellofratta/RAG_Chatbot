@@ -2,10 +2,10 @@ name: cosmos
 
 services:
   db:
-    image: postgres:18
+    image: pgvector/pgvector:pg16
     environment:
       POSTGRES_USER: MarcelloF
-      POSTGRES_PASSWORD: Crack.007
+      POSTGRES_PASSWORD:
       POSTGRES_DB: rag_chatbot
     ports:
     - "3423:5432"
