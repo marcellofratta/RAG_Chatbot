@@ -4,5 +4,13 @@ services:
   db:
     image: postgres:18
     environment:
-      POSTGRES_USER: example
-      POSTGRES_DB: exampledb
+      POSTGRES_USER: MarcelloF
+      POSTGRES_PASSWORD: Crack.007
+      POSTGRES_DB: rag_chatbot
+    ports:
+    - "3423:5432"
+    volumes:
+    - db_data:/var/lib/postgresql/data
+
+volumes:
+  db_data:
