@@ -10,5 +10,5 @@ class Settings(BaseSettings):
 
 
 @cache
-def get_settings():
+def get_settings() -> Settings:
     return Settings()
